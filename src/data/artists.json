@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "lina-moreau",
+    "name": "Lina Moreau",
+    "bio": "Lina paints luminous color fields inspired by dusk over the Mediterranean. Her work lives between landscape and memory.",
+    "location": "Marseille, France",
+    "statement": "I chase the last hour of light — the moment a horizon becomes a feeling rather than a place."
+  },
+  {
+    "slug": "jiro-takahashi",
+    "name": "Jiro Takahashi",
+    "bio": "Jiro works in quiet greens and layered glazes, drawing from forests outside Kyoto and the patience of traditional ink practice.",
+    "location": "Kyoto, Japan",
+    "statement": "A painting should breathe. I leave space for the viewer to walk into the trees."
+  },
+  {
+    "slug": "amara-cole",
+    "name": "Amara Cole",
+    "bio": "Amara sculpts bronze and stone into compact, architectural forms that feel both ancient and newly made.",
+    "location": "Accra, Ghana",
+    "statement": "Sculpture is a conversation with weight. I want each piece to hold stillness and tension at once."
+  }
+]

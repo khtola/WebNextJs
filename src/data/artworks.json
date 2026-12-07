@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "golden-horizon",
+    "title": "Golden Horizon",
+    "artistSlug": "lina-moreau",
+    "year": 2024,
+    "medium": "painting",
+    "category": "Abstract Painting",
+    "description": "A warm study of late light, built from stacked washes of amber, coral, and dusk. The circular form at the center reads as sun, moon, or memory — depending on how long you look.",
+    "image": "/artwork/painting-01.jpg",
+    "featured": true,
+    "dimensions": "90 × 120 cm",
+    "price": "Inquire"
+  },
+  {
+    "slug": "quiet-forest",
+    "title": "Quiet Forest",
+    "artistSlug": "jiro-takahashi",
+    "year": 2023,
+    "medium": "painting",
+    "category": "Landscape Painting",
+    "description": "Deep canopy greens open into a pale shaft of light. Layers of glaze create the sensation of walking under leaves after rain.",
+    "image": "/artwork/painting-02.jpg",
+    "featured": true,
+    "dimensions": "80 × 100 cm",
+    "price": "4,800"
+  },
+  {
+    "slug": "still-volume",
+    "title": "Still Volume",
+    "artistSlug": "amara-cole",
+    "year": 2025,
+    "medium": "sculpture",
+    "category": "Bronze Sculpture",
+    "description": "A compact bronze form that holds a quiet, architectural presence. The surface catches cool light along a single, turning plane.",
+    "image": "/artwork/sculpture-01.jpg",
+    "featured": true,
+    "dimensions": "42 × 28 × 24 cm",
+    "price": "6,200"
+  },
+  {
+    "slug": "ember-field",
+    "title": "Ember Field",
+    "artistSlug": "lina-moreau",
+    "year": 2022,
+    "medium": "painting",
+    "category": "Abstract Painting",
+    "description": "A companion to Golden Horizon, this canvas leans into deeper rusts and a slower, more grounded heat.",
+    "image": "/artwork/painting-01.jpg",
+    "featured": false,
+    "dimensions": "70 × 90 cm",
+    "price": "3,400"
+  },
+  {
+    "slug": "after-rain",
+    "title": "After Rain",
+    "artistSlug": "jiro-takahashi",
+    "year": 2024,
+    "medium": "digital",
+    "category": "Digital Artwork",
+    "description": "A digital forest study composed from scanned pigment studies and hand-drawn marks. Soft light pools between trunks.",
+    "image": "/artwork/painting-02.jpg",
+    "featured": false,
+    "dimensions": "Digital print, edition of 12",
+    "price": "890"
+  },
+  {
+    "slug": "threshold",
+    "title": "Threshold",
+    "artistSlug": "amara-cole",
+    "year": 2023,
+    "medium": "sculpture",
+    "category": "Bronze Sculpture",
+    "description": "A smaller bronze that suggests a doorway rather than a figure — an invitation to pause.",
+    "image": "/artwork/sculpture-01.jpg",
+    "featured": false,
+    "dimensions": "18 × 12 × 10 cm",
+    "price": "1,950"
+  }
+]
